@@ -2,7 +2,7 @@
 
 > A WeChall Christmas Challenge
 
-[Christmas market square with a giant wreath, looping ribbons, a tortoise in a Santa hat, and a reader with an open book](wechall-xmas-2026.png)
+![Christmas market square with a giant wreath, looping ribbons, a tortoise in a Santa hat, and a reader with an open book](wechall-xmas-2026.png)
 
 *Brouwer, Martin-Löf, Voevodsky*
 
