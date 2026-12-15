@@ -6,6 +6,8 @@
 
 *Brouwer, Martin-Löf, Voevodsky*
 
+[Preview](https://quangntenemy.github.io/wechall-xmas-2026/)
+
 ## Story
 
 The snow had been falling over the old Institute of WeChall since sunset.
